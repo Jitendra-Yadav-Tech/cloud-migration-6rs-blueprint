@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+.DS_Store
+Thumbs.db

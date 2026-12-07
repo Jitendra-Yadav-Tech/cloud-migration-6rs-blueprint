@@ -1,0 +1,5 @@
+wave_id,workload_name,criticality,strategy_6r,source_platform,target_service,region,downtime_tolerance,rto_minutes,rpo_minutes,owner
+W0,landing-zone-core,Tier-1,Foundation,Greenfield,VNet/Firewall/Bastion/KeyVault,India+USA,Zero,15,5,CloudPlatformTeam
+W1,internal-portal,Tier-3,Replatform,VMware,App Services + PostgreSQL,India,Minimal,120,60,AppTeam-A
+W2,ecommerce-3tier,Tier-1,Rehost,VMware,FrontDoor + AppGw WAF + VM + ILB + DB,India+USA,Zero,15,5,AppTeam-B
+W3,knowledge-rag-api,Tier-2,Refactor,Monolith,AKS + CosmosDB + GenAI RAG,India,Zero,30,15,GenAITeam
